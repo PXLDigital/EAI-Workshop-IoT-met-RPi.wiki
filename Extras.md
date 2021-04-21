@@ -1,0 +1,1 @@
+#Extra functies en commando's voor de PiDiscordBOT
