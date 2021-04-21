@@ -11,3 +11,4 @@ Voer de opdrachten uit in onderstaande volgorde om de workshop tot een goed eind
 7. [Hoe security aan of uit zetten a.d.h.v. de bot](https://github.com/PXLDigital/EAI-Workshop-IoT-met-RPi/wiki/Hoe-security-aan-of-uit-zetten-a.d.h.v.-de-bot)
 
 Als je bovenstaande opdrachten werken heb je de Workshop succesvol uitgevoerd. Maak gerust nog een eigen commando aan als uitbreiding met een werking naar keuze.
+Als uitbreiding mag je ook zeker een kijkje nemen hier [extra functies/commando's voor de BOT](https://github.com/PXLDigital/EAI-Workshop-IoT-met-RPi/wiki/Extra-functies-en-commando's-voor-de-bot)
