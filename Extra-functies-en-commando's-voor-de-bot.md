@@ -27,7 +27,7 @@ In deze regel kan je ook de prefix aanpassen naar wat je wilt door tussen de aan
 Als je dit hebt gedaan maak je een nieuw commando aan met als naam def. In dit commando start je met een Embed aan te maken. Deze Embed moeten 3 parameters worden meegegeven:
 * title: de titel van de embed
 * description: een korte beschrijving van waarover de embed gaat
-* color: de kleur van de embed
+* color: de kleur van de embed. [vooraf gedefinieerde discord kleuren](https://github.com/PXLDigital/EAI-Workshop-IoT-met-RPi/wiki/vooraf-gedefinieerde-discord-kleuren)
 
 Dit is de basis van de embed. Om nu de commando's er in te zetten moeten er velden worden toegevoegd deze velden bevatten opnieuw 3 parameters: 
 * name: de naam van het commando
