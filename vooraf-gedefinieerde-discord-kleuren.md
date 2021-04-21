@@ -1,4 +1,4 @@
-# Dit zijn alle vooraf gedefinieerde kleuren van discord:
+#vooraf gedefinieerde discord kleuren
 Voor een kleur te krijgen is er het commando discord.Colour.#COLOURNAME() met #COLOURNAME als een van de volgende kleuren (deze komen overeen met de kleuren erlangs)
 * ![#1abc9c](https://via.placeholder.com/20/1abc9c/000000?text=+) `teal`
 * ![#11806a](https://via.placeholder.com/20/11806a/000000?text=+) `dark_teal`
