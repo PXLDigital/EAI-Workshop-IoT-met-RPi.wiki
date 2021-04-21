@@ -1,9 +1,29 @@
 # Dit zijn alle vooraf gedefinieerde kleuren van discord:
-Voor een kleur te krijgen is er het commando discord.Colour.#NAAM() met naam de volgende namen (deze komen overeen met de kleuren erlangs)
-* ![#f03c15](https://via.placeholder.com/15/1abc9c/000000?text=+) `teal()`
-* ![#f03c15](https://via.placeholder.com/15/1abc9c/000000?text=+) `teal()`
-* ![#f03c15](https://via.placeholder.com/15/1abc9c/000000?text=+) `teal()`
-* ![#f03c15](https://via.placeholder.com/15/1abc9c/000000?text=+) `teal()`
-* ![#f03c15](https://via.placeholder.com/15/1abc9c/000000?text=+) `teal()`
-* ![#f03c15](https://via.placeholder.com/15/1abc9c/000000?text=+) `teal()`
-* ![#f03c15](https://via.placeholder.com/15/1abc9c/000000?text=+) `teal()`
+Voor een kleur te krijgen is er het commando discord.Colour.#COLOURNAME() met #COLOURNAME als een van de volgende kleuren (deze komen overeen met de kleuren erlangs)
+* ![#1abc9c](https://via.placeholder.com/20/1abc9c/000000?text=+) `teal`
+* ![#11806a](https://via.placeholder.com/20/11806a/000000?text=+) `dark_teal`
+* ![#2ecc71](https://via.placeholder.com/20/2ecc71/000000?text=+) `green`
+* ![#1f8b4c](https://via.placeholder.com/20/1f8b4c/000000?text=+) `dark_green`
+* ![#3498db](https://via.placeholder.com/20/3498db/000000?text=+) `blue`
+* ![#206694](https://via.placeholder.com/20/206694/000000?text=+) `dark_blue`
+* ![#9b59b6](https://via.placeholder.com/20/9b59b6/000000?text=+) `purple`
+* ![#71368a](https://via.placeholder.com/20/71368a/000000?text=+) `dark_purple`
+* ![#e91e63](https://via.placeholder.com/20/e91e63/000000?text=+) `magenta`
+* ![#ad1457](https://via.placeholder.com/20/ad1457/000000?text=+) `dark_magenta`
+* ![#f1c40f](https://via.placeholder.com/20/f1c40f/000000?text=+) `gold`
+* ![#c27c0e](https://via.placeholder.com/20/c27c0e/000000?text=+) `dark_gold`
+* ![#e67e22](https://via.placeholder.com/20/e67e22/000000?text=+) `orange`
+* ![#a84300](https://via.placeholder.com/20/a84300/000000?text=+) `dark_orange`
+* ![#e74c3c](https://via.placeholder.com/20/e74c3c/000000?text=+) `red`
+* ![#992d22](https://via.placeholder.com/20/992d22/000000?text=+) `dark_red`
+* ![#95a5a6](https://via.placeholder.com/20/95a5a6/000000?text=+) `lighter_grey`
+* ![#95a5a6](https://via.placeholder.com/20/95a5a6/000000?text=+) `lighter_gray`
+* ![#979c9f](https://via.placeholder.com/20/979c9f/000000?text=+) `light_grey`
+* ![#979c9f](https://via.placeholder.com/20/979c9f/000000?text=+) `light_gray`
+* ![#607d8b](https://via.placeholder.com/20/607d8b/000000?text=+) `dark_grey`
+* ![#607d8b](https://via.placeholder.com/20/607d8b/000000?text=+) `dark_gray`
+* ![#546e7a](https://via.placeholder.com/20/546e7a/000000?text=+) `darker_grey`
+* ![#546e7a](https://via.placeholder.com/20/546e7a/000000?text=+) `darker_gray`
+* ![#7289da](https://via.placeholder.com/20/7289da/000000?text=+) `blurple`
+* ![#99aab5](https://via.placeholder.com/20/99aab5/000000?text=+) `greyple`
+* ![#36393F](https://via.placeholder.com/20/36393F/000000?text=+) `dark_theme`
