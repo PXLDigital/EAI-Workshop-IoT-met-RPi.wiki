@@ -51,3 +51,8 @@ async def motionDetection():
             GPIO.cleanup()
         await asyncio.sleep(1)
 ```
+
+Bij het declareren van de PIR motion detector moet je nog alarmActief declareren: 
+´´´python
+alarmActief = 0
+´´´
