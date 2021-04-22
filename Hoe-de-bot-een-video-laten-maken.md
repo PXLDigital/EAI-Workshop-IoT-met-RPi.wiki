@@ -26,6 +26,7 @@ In bovenstaande functie staat zowel de code voor een video te maken als het omze
 In de code hieronder wordt de functie opgeroepen op de juiste manier. De functie moet worden opgeroepen met 2 locaties waar de bestanden moeten worden opgeslagen. 
 ```python
 convert_video('/home/pi/Desktop/IOT_Workshop/video.h264', '/home/pi/Desktop/IOT_Workshop/video.mp4')
+await ctx.send(file=discord.File('/home/pi/Desktop/IOT_Workshop/video.mp4'))
 ```
 Als laatste moeten we het .mp4 bestand terug verwijderen. Indien we dit bestand niet verwijderen, kan dit later errors geven waardoor er verkeerde video's gestuurd worden.
 Dit stuk code wordt toegevoegd onder het oproepen van de bovenstaande funtie.
