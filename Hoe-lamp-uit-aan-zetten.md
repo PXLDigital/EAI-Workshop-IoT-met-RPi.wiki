@@ -6,6 +6,8 @@ eerst moeten we een aantal variabelen declareren zodat we onze relais kunnen aan
 
 ```python
 #RELAIS declareren
+
+GPIO.setmode(GPIO.BCM)
 gpio2 = 21
 gesloten = 0
 GPIO.setup(gpio2,GPIO.OUT)
