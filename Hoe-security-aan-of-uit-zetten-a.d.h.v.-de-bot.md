@@ -38,7 +38,7 @@ async def motionDetection():
                 if current_state == 1:
                     if not msg_sent:
                         await channel.send('Beweging gedetecteerd')
-                        convert_video('/home/pi/Desktop/IOT_Workshop/video.h264', '/home/pi/Desktop/IOT_Workshop/video.mp4', 5)
+                        convert_video('/home/pi/Desktop/IOT_Workshop/video.h264', '/home/pi/Desktop/IOT_Workshop/video.mp4')
                         await channel.send(file=discord.File('/home/pi/Desktop/IOT_Workshop/video.mp4'))
                         commando = "rm " +"/home/pi/Desktop/IOT_Workshop/video.mp4"
                         call([commando], shell=True)
