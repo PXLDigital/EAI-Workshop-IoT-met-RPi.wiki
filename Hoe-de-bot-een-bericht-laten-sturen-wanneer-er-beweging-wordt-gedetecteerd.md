@@ -11,7 +11,7 @@ Het volgende stukje code is het declareren van de bewegingssensor. Merk op dat d
 #PIR declareren
 GPIO.setmode(GPIO.BCM)
 GPIO.setwarnings(False)
-pir_sensor = 26 #GPIO voor pir sensor
+pir_sensor = 24 #GPIO voor pir sensor
 GPIO.setup(pir_sensor, GPIO.IN, GPIO.PUD_DOWN) #voor ruis weg te werken
 current_state = 0
 ```
