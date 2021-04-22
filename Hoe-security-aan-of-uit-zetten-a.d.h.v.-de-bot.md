@@ -53,6 +53,6 @@ async def motionDetection():
 ```
 
 Bij het declareren van de PIR motion detector moet je nog alarmActief declareren: 
-´´´python
+```python
 alarmActief = 0
-´´´
+```
