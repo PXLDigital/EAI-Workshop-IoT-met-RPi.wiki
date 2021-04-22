@@ -8,13 +8,13 @@ fp = open(pfp_path, 'rb')
 pfp = fp.read()
 @bot.event
 async def on_ready():
-    #await bot.user.edit(avatar = pfp)
+    await bot.user.edit(avatar = pfp)
     print('Bot opgestart en ingelogd als:')
     print(bot.user.name)
     print(bot.user.id)
     print('------')
 ```
-In deze code wordt er vanuit gegaan dat "avatar.jpg" in dezelfde mat staat als Workshop.py. Als de code snel achter elkaar word opgestart kan het zijn dat er een foutmelding wordt gegeven dat de avatar niet zo snel achter elkaar kan worden aangepast. Echter zal de bot wel opstarten en zal dit niet voor problemen zorgen.
+In deze code wordt er vanuit gegaan dat "avatar.jpg" in dezelfde map staat als Workshop.py. Als de code snel achter elkaar word opgestart kan het zijn dat er een foutmelding wordt gegeven dat de avatar niet zo snel achter elkaar kan worden aangepast. Echter zal de bot wel opstarten en zal dit niet voor problemen zorgen.
 
 ***
 ## Eigen helpfunctie
